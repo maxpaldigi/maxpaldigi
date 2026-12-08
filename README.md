@@ -4,8 +4,22 @@
   <a href="https://deepakpal.com.np"><img src="https://img.shields.io/badge/deepakpal.com.np-0F172A?style=for-the-badge&logo=googlechrome&logoColor=22C55E" alt="Website: deepakpal.com.np"></a>
   <a href="https://www.linkedin.com/in/max-pal"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=22C55E" alt="LinkedIn"></a>
   <a href="mailto:maxpal1234@gmail.com"><img src="https://img.shields.io/badge/Email_me-0F172A?style=for-the-badge&logo=gmail&logoColor=22C55E" alt="Email"></a>
-
+  <a href="#play"><img src="https://img.shields.io/badge/Play_a_game-0F172A?style=for-the-badge&logo=itchdotio&logoColor=22C55E" alt="Jump to the games"></a>
 </p>
+
+## Play
+
+**My portfolio is a game.** Climb from base camp to the summit and pick up my projects on the way: [deepakpal.com.np](https://deepakpal.com.np)
+
+<a href="https://deepakpal.com.np"><img src="https://img.shields.io/badge/Play_Himalaya_Climb-0F172A?style=for-the-badge&logo=gamejolt&logoColor=22C55E" alt="Play Himalaya Climb, my portfolio game"></a>
+
+And down here, a snake eats my last year of commits. It redraws every morning, so the more I ship, the more it gets to eat.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxpaldigi/maxpaldigi/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maxpaldigi/maxpaldigi/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/maxpaldigi/maxpaldigi/output/snake-dark.svg" width="100%" alt="A snake eating my GitHub contribution graph">
+</picture>
 
 ## What I build
 
