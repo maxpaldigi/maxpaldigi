@@ -13,6 +13,26 @@
 
 <a href="https://deepakpal.com.np"><img src="https://img.shields.io/badge/Play_Himalaya_Climb-0F172A?style=for-the-badge&logo=gamejolt&logoColor=22C55E" alt="Play Himalaya Climb, my portfolio game"></a>
 
+<!-- CONNECT4:START -->
+### Connect Four
+
+One board, shared by everyone who visits. Take a turn, then come back to see who won.
+
+**It's 🔴 Red's turn.** Click a column number to drop a piece.
+
+| [**1**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C1&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**2**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C2&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**3**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**4**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**5**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C5&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**6**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C6&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) | [**7**](https://github.com/maxpaldigi/maxpaldigi/issues/new?title=connect4%7Cdrop%7C7&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%2C%20no%20typing%20needed.%20The%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20within%20a%20minute.) |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+<sub>Last moves: none yet, make the first one!</sub><br>
+<sub>Games finished: 0 · 🔴 0 · 🟡 0 · draws 0</sub>
+<!-- CONNECT4:END -->
+
 And down here, a snake eats my last year of commits. It redraws every morning, so the more I ship, the more it gets to eat.
 
 <picture>
