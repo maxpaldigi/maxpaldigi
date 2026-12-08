@@ -5,13 +5,21 @@
     ".......",
     ".......",
     ".......",
-    "......."
+    "...R..."
   ],
-  "turn": "R",
+  "turn": "Y",
   "status": "playing",
-  "last_user": null,
-  "moves": [],
-  "players": {},
+  "last_user": "maxpaldigi",
+  "moves": [
+    {
+      "user": "maxpaldigi",
+      "piece": "R",
+      "col": 4
+    }
+  ],
+  "players": {
+    "maxpaldigi": 1
+  },
   "stats": {
     "games": 0,
     "R": 0,
